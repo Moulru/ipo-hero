@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-28T03:07:09.422Z",
+  "generatedAt": "2026-11-28T20:29:22.022Z",
   "count": 64,
   "ipos": [
     {
       "id": "n2348",
       "name": "씨아이에스케미칼",
       "sector": "기타",
-      "offerPrice": 6800,
-      "priceLow": 5400,
-      "priceHigh": 6800,
+      "offerPrice": 6000,
+      "priceLow": 5000,
+      "priceHigh": 6000,
       "priceConfirmed": false,
       "subscriptionStart": "2027-01-21",
       "subscriptionEnd": "2027-01-22",
