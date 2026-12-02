@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T23:33:39.141Z",
-  "count": 63,
+  "generatedAt": "2026-12-02T12:55:01.999Z",
+  "count": 62,
   "ipos": [
     {
       "id": "n2348",
@@ -1223,30 +1223,6 @@
       "ticker": null,
       "market": null,
       "demandForecastDate": "2026-11-16",
-      "rarity": "common",
-      "isReal": true
-    },
-    {
-      "id": "n2345",
-      "name": "아델",
-      "sector": "기타",
-      "offerPrice": 23445,
-      "priceLow": 18000,
-      "priceHigh": 25000,
-      "priceConfirmed": true,
-      "subscriptionStart": "2026-11-23",
-      "subscriptionEnd": "2026-11-24",
-      "listingDate": "2026-12-02",
-      "competitionRate": null,
-      "institutionalRate": null,
-      "lockupRatio": null,
-      "offerAmount": 391,
-      "listingReturn": null,
-      "expectedPer10": null,
-      "underwriter": "삼성증권,미래에셋증권",
-      "ticker": null,
-      "market": null,
-      "demandForecastDate": "2026-11-12",
       "rarity": "common",
       "isReal": true
     },
