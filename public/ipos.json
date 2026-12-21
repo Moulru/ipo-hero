@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:29:48.121Z",
+  "generatedAt": "2026-12-21T18:10:01.344Z",
   "count": 59,
   "ipos": [
     {
@@ -236,8 +236,8 @@
       "listingReturn": null,
       "expectedPer10": 1.55,
       "underwriter": "한국투자증권",
-      "ticker": null,
-      "market": null,
+      "ticker": "273940",
+      "market": "코스닥",
       "demandForecastDate": "2026-12-02",
       "rarity": "common",
       "isReal": true
