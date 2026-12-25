@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:03:44.962Z",
+  "generatedAt": "2026-12-25T21:28:28.261Z",
   "count": 59,
   "ipos": [
     {
@@ -30,9 +30,9 @@
       "id": "n2363",
       "name": "피지티",
       "sector": "기타",
-      "offerPrice": 20000,
-      "priceLow": 18000,
-      "priceHigh": 20000,
+      "offerPrice": 18000,
+      "priceLow": 15000,
+      "priceHigh": 18000,
       "priceConfirmed": false,
       "subscriptionStart": "2027-01-26",
       "subscriptionEnd": "2027-01-27",
@@ -174,9 +174,9 @@
       "id": "n2366",
       "name": "제이앤티지",
       "sector": "기타",
-      "offerPrice": 31900,
-      "priceLow": 26400,
-      "priceHigh": 31900,
+      "offerPrice": 26000,
+      "priceLow": 21000,
+      "priceHigh": 26000,
       "priceConfirmed": false,
       "subscriptionStart": "2027-01-13",
       "subscriptionEnd": "2027-01-14",
